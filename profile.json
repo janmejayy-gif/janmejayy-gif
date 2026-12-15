@@ -1,0 +1,63 @@
+{
+  "username": "janmejayy-gif",
+  "name": "Janmejay Tiwari",
+  "accent": "#d7ff3c",
+  "roles": ["Full-stack developer", "cybersecurity", "creative builder"],
+  "chips": ["@janmejayy-gif", "ONE DICE", "Uttar Pradesh"],
+  "headlines": [
+    "Full-stack developer exploring cybersecurity.",
+    "Building Artist Adda, Portfolio, and Jalrakshak.",
+    "Shipping code, music, and video from Uttar Pradesh."
+  ],
+  "about": "Full-stack developer with a strong interest in cybersecurity. Outside code, I work on singing, video editing, and problem-solving at ONE DICE.",
+  "now": "building Artist Adda and sharpening DSA in Java.",
+  "links": [
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@janmejayy-gif",
+      "url": "https://github.com/janmejayy-gif"
+    }
+  ],
+  "work_subtitle": "selected repositories",
+  "projects": [
+    {
+      "repo": "Adda-Artist-",
+      "description": "Artist-to-record-label marketplace for original music and licensing.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "Portfolio",
+      "description": "Personal developer portfolio showcasing projects and skills.",
+      "language": "HTML",
+      "language_color": "#e34c26"
+    },
+    {
+      "repo": "Jalrakshak",
+      "description": "Java application built around water monitoring and conservation.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "SIH26016",
+      "description": "Smart India Hackathon web project built with JavaScript.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    }
+  ],
+  "tools": [
+    "js",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb",
+    "java",
+    "html",
+    "css",
+    "git",
+    "github",
+    "vscode",
+    "linux"
+  ]
+}
